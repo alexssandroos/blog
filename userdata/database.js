@@ -140,6 +140,13 @@ window.VUELOG_DATABASE = {
         'pt-BR': 'Python'
       },
       slug: 'python'
+    },
+    {
+      title: {
+        'en-US': 'Databricks',
+        'pt-BR': 'Databricks'
+      },
+      slug: 'databricks'
     }
 
   ],
@@ -279,7 +286,16 @@ window.VUELOG_DATABASE = {
       slug: 'python-tricks',
       category: 'python',
       date: '2023-06-23'
-    } 
+    } ,
+    {
+      title: {
+        'en-US': 'Getting Started with Databricks',
+        'pt-BR': 'Primeiros Passos com Databricks'
+      },
+      slug: 'primeiros-passos-databricks',
+      category: 'databricks',
+      date: '2026-12-30'
+    }
 
   ]
 }
